@@ -22,7 +22,19 @@ sources:
   - label: 'U.S. HUD, Assistance Animals (Fair Housing)'
     url: >-
       https://www.hud.gov/program_offices/fair_housing_equal_opp/assistance_animals
-annotations: []
+annotations:
+  - date: '2026-11-30'
+    type: additive
+    note: >-
+      November 2026: the safest pet rule is a written one that goes to every
+      applicant before any fee, and it should say in the same document that
+      service and support animals are not pets: no pet restriction, pet rent, or
+      pet deposit applies to them, and they are allowed even at properties
+      advertised as no-pet. You may ask for reliable documentation of the
+      disability-related need, but not about the disability itself. Takeaway:
+      put the pet policy and the assistance-animal policy on the same criteria
+      sheet so the answer on the phone never changes with the caller.
+    post: the-test-is-whether-a-policy-exists
 ---
 
 Yes, if the animal is truly a pet. Pet owners are not a protected class, and California does not require you to allow pets. What you can't do is treat a service animal or emotional support animal as a pet: those are assistance animals under fair housing law, and you have to consider them as a reasonable accommodation even under a no-pets policy.

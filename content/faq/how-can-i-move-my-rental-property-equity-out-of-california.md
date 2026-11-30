@@ -10,7 +10,8 @@ topicDescription: >-
 type: objective
 derivedFrom:
   - getting-your-money-out-of-california
-  - the-disappearing-first-time-buyer-why-it-strengthens-your-rental-and-changes-your-endgame
+  - >-
+    the-disappearing-first-time-buyer-why-it-strengthens-your-rental-and-changes-your-endgame
   - your-insurance-just-jumped-35-can-you-pass-it-to-the-tenant
 created: '2026-06-25'
 order: 3
@@ -22,7 +23,22 @@ sources:
     url: 'https://www.irs.gov/publications/p551'
   - label: 'California Courts Self-Help: Wills, estates, and advance care planning'
     url: 'https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents'
-annotations: []
+annotations:
+  - date: '2026-11-30'
+    type: additive
+    note: >-
+      November 2026: two refinements to the hold-instead-of-sell path. First, a
+      cash-out refinance is the tax-free way to collect appreciation without
+      moving anything: loan proceeds aren't income, though the bigger payment
+      brings back the carrying question. Second, passing the property to heirs
+      still gets the IRC §1014 income-tax step-up, but since Proposition 19
+      (transfers on or after February 16, 2021) a rental left to children is
+      generally reassessed for property tax at current value; the parent-child
+      exclusion now covers mainly a family home the child moves into. Takeaway:
+      hold-to-death still saves income tax; budget for the higher property tax
+      your heirs will carry.
+    post: >-
+      the-appreciation-bet-why-nobody-buys-a-ventura-county-rental-for-the-cash-flow
 related:
   - capital-gains-when-selling-a-california-rental
   - what-happens-to-existing-tenant-leases-when-i-sell-my-rental

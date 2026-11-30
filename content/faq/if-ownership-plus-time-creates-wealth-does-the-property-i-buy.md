@@ -4,15 +4,28 @@ question: >-
   matter?
 topic: buying-and-investing
 topicTitle: Buying & Investing in Real Estate
-topicDescription: >-
-  Practical guidance for buying, converting, and building a rental portfolio.
+topicDescription: 'Practical guidance for buying, converting, and building a rental portfolio.'
 type: subjective
 derivedFrom:
   - real-estate-doesnt-create-wealth
 created: '2026-08-17'
 order: 9
 sources: []
-annotations: []
+annotations:
+  - date: '2026-11-30'
+    type: additive
+    note: >-
+      November 2026: the 2008 crash is the cleanest proof of the answer above.
+      In Ventura County the median fell about 45% from late 2005 to the end of
+      2008 and didn't regain the peak until 2020. Whether an owner came out
+      ahead had little to do with which house they bought and everything to do
+      with financing and carrying capacity: owners who could cover the gap
+      rented the property out and held, and those forced to sell inside the
+      window took the loss. Takeaway: before asking whether a property
+      cash-flows, ask whether you can carry it through a downturn and how you
+      plan to collect: refinance, 1031 exchange, or hold for heirs.
+    post: >-
+      the-appreciation-bet-why-nobody-buys-a-ventura-county-rental-for-the-cash-flow
 ---
 
 It matters, but less than when you start. A property you can hold through a bad stretch beats a better property you are forced to sell in year four, and that comparison is not close.
