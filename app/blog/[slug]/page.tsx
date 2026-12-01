@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { MDXRemote } from 'next-mdx-remote/rsc'
+import { mdxOptions, mdxComponents } from '@/lib/mdx-render'
 import { getAllPosts, getPostBySlug, getSeriesContext } from '@/lib/blog'
 import { getFaqEntry, faqEntryUrl } from '@/lib/faq'
 import { FAQ_CACHE_KEY } from '@/lib/faq-cache-key'
@@ -101,7 +102,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         )}
 
         <div className="blog-content mx-auto max-w-3xl">
-          <MDXRemote source={post.content} />
+          <MDXRemote source={post.content} options={mdxOptions} components={mdxComponents} />
         </div>
 
         {/* SERIES NAV — prev/next within a multi-part series (links only) */}

@@ -199,3 +199,58 @@ a {
   color: #e5b94e;
   text-decoration: underline;
 }
+/* ---- Tables in blog posts and FAQ answers (GFM via lib/mdx-render.tsx) ---- */
+.blog-content .table-scroll {
+  margin: 1.75rem 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid rgba(147, 197, 253, 0.25);
+  border-radius: 0.5rem;
+}
+
+.blog-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.blog-content thead th {
+  background: rgba(95, 168, 224, 0.18);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.blog-content th,
+.blog-content td {
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid rgba(147, 197, 253, 0.18);
+  vertical-align: top;
+}
+
+.blog-content td {
+  min-width: 7rem;
+}
+
+.blog-content tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.blog-content tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.blog-content td strong {
+  color: #ffffff;
+}
+
+/* Inline images and charts: never wider than the column */
+.blog-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.75rem auto;
+  border-radius: 0.5rem;
+}

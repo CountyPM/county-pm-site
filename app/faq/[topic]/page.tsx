@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { MDXRemote } from 'next-mdx-remote/rsc'
+import { mdxOptions, mdxComponents } from '@/lib/mdx-render'
 import {
   getFaqTopics,
   getFaqTopic,
@@ -86,7 +87,7 @@ export default async function FaqTopicPage({ params }: PageProps) {
               </h2>
 
               <div className="blog-content mt-5">
-                <MDXRemote source={entry.answer} />
+                <MDXRemote source={entry.answer} options={mdxOptions} components={mdxComponents} />
               </div>
 
               {entry.sources.length > 0 ? (
