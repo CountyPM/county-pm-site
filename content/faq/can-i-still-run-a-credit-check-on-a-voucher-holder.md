@@ -18,7 +18,17 @@ sources:
   - label: 'CA Civil Rights Dept., Source of Income Protections in Housing (FAQ)'
     url: >-
       https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/02/SourceofIncomeFAQ_ENG.pdf
-annotations: []
+annotations:
+  - date: '2026-12-07'
+    type: additive
+    note: >-
+      December 2026: the trap we see most is a published hard credit cutoff
+      sitting right next to "we accept vouchers" in the same listing. That's a
+      contradiction in writing, and a blanket score cutoff can also draw a
+      disparate-impact claim on its own. Takeaway: if you keep a credit
+      standard, write the alternative-evidence path into the same criteria sheet
+      so the two never appear separately.
+    post: the-test-is-whether-a-policy-exists
 ---
 
 Yes, but credit can't be the only door. Since January 1, 2024, Government Code §12955(o)(1)(B) says that when a government rent subsidy is involved, you may not use an applicant's credit history unless you offer them the option to provide lawful, verifiable alternative evidence of their ability to pay their share of the rent instead.

@@ -18,7 +18,17 @@ sources:
   - label: 'CA Civil Rights Dept., Source of Income Protections in Housing (FAQ)'
     url: >-
       https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/02/SourceofIncomeFAQ_ENG.pdf
-annotations: []
+annotations:
+  - date: '2026-12-07'
+    type: additive
+    note: >-
+      December 2026: same rule, different numbers, same result. On a $3,000
+      house where the voucher pays $2,400, a three-times standard applies to the
+      tenant's $600, so the applicant needs $1,800 a month, not $9,000. Saying
+      "three times the rent" to a voucher holder out of habit is still the most
+      common fair housing failure among small landlords. Takeaway: train whoever
+      answers the phone to say "three times your share of the rent."
+    post: the-test-is-whether-a-policy-exists
 ---
 
 Apply it only to the tenant's share of the rent. Government Code §12955(o)(1)(A) makes it unlawful, where there is a government rent subsidy, to use an income standard that isn't based on the portion of the rent the tenant actually pays.

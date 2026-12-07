@@ -17,7 +17,17 @@ sources:
   - label: 'Just cause eviction provisions, Cal. Civ. Code §1946.2'
     url: >-
       https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2.
-annotations: []
+annotations:
+  - date: '2026-12-07'
+    type: additive
+    note: >-
+      December 2026: the cap keeps up with inflation only if you take the
+      increase. There is no banking under AB 1482, so an allowed increase you
+      skip is lost for good, and the loss compounds because every later increase
+      is figured from the lower base. Takeaway: decide on the increase every
+      year, even if you choose a small one, rather than letting the anniversary
+      pass.
+    post: the-increase-you-didnt-take-is-gone
 ---
 
 No. California's statewide cap under the Tenant Protection Act (AB 1482, Civil Code §1947.12) limits increases on covered units to 5% plus the regional rate of inflation (CPI), or 10%, whichever is lower, in any 12-month period. Because the formula is built on CPI, the allowed increase rises when inflation rises.

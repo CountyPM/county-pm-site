@@ -889,6 +889,30 @@
           "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1296"
         }
       ]
+    },
+    {
+      "id": "ca-price-gouging-pc396",
+      "match": [
+        "price gouging",
+        "penal code 396",
+        "state of emergency",
+        "emergency rent cap",
+        "emergency proclamation",
+        "160% of hud",
+        "160 percent"
+      ],
+      "facts": "Cal. Penal Code §396: after a state or local emergency is proclaimed, rent on housing with an initial lease term of one year or less may not rise more than 10% above the pre-emergency rent, for existing AND prospective tenants (subd. (e)), for 30 days or any extended period (subd. (g)). Housing not on the rental market in the prior year is capped at 160% of HUD fair market rent (+5% if fully furnished) (subd. (j)(11)(B)). Exceptions: increases directly attributable to repairs/additions beyond normal maintenance, or contractually agreed before the proclamation. Violation = misdemeanor, up to 1 year county jail and/or $10,000 fine (subd. (h)); also unfair competition under B&P 17200 (subd. (i)). Bars evicting to re-rent higher (subd. (f)).",
+      "currencyNote": "Verified 2026-12-07 against FindLaw text (current as of Jan 1, 2026). Active trigger: Governor proclamation of Dec. 2, 2026 for Los Angeles and Ventura counties; CAA lists Jan. 1, 2027 as the last day unless extended. Extensions are common — re-check Cal OES / CAA before relying on an end date.",
+      "sources": [
+        {
+          "label": "Cal. Penal Code §396 (price gouging during a declared emergency)",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=396"
+        },
+        {
+          "label": "Cal OES — Price Gouging",
+          "url": "https://caloes.ca.gov/cal-oes-divisions/legal-affairs/price-gouging"
+        }
+      ]
     }
   ]
 }

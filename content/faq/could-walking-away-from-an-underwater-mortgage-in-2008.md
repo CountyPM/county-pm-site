@@ -22,7 +22,20 @@ sources:
   - label: Cal. Code Civ. Proc. §580d — no deficiency after a trustee's sale
     url: >-
       https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=580d
-annotations: []
+annotations:
+  - date: '2026-12-07'
+    type: additive
+    note: >-
+      December 2026: two points owners ask about most. First, a loan used to buy
+      a rental never had purchase-money protection under §580b; only a loan to
+      buy a one-to-four unit home the borrower lived in did. Second, the
+      deficiency suits that did happen after 2008 came mostly from junior
+      lenders (second trust deeds, home equity lines, hard-money notes) wiped
+      out by the first lender's trustee's sale, and many owners answered them
+      with a Chapter 7 discharge. Takeaway: if you're weighing a cash-out
+      refinance today, the cash-out portion is recourse debt, so price that risk
+      in.
+    post: who-could-walk-away-in-2008-and-why-the-rules-have-changed
 ---
 
 In 2008 it depended on the loan. An original purchase-money loan on a one-to-four unit home the owner lived in was protected by California's anti-deficiency law, Code of Civil Procedure §580b: the lender could take the house but could not chase the borrower for the shortfall. Those owners could, and many did, hand back the keys.

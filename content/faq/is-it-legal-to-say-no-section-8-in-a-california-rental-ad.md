@@ -23,7 +23,16 @@ sources:
   - label: 'CA Civil Rights Dept., Source of Income Protections in Housing (FAQ)'
     url: >-
       https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/02/SourceofIncomeFAQ_ENG.pdf
-annotations: []
+annotations:
+  - date: '2026-12-07'
+    type: additive
+    note: >-
+      December 2026: the ad itself is the violation. "No Section 8," "no
+      vouchers," or "private pay only" is unlawful on its face, whether or not
+      any applicant was turned away, and the rule reaches informal posts on
+      Facebook groups and Nextdoor just as it does a formal listing. Takeaway:
+      read every post about a vacancy, however casual, as if it were the lease.
+    post: your-rental-ad-is-the-first-legal-document-of-the-tenancy
 ---
 
 No. Since January 1, 2020, source of income, including a federal Housing Choice Voucher (Section 8), has been a protected class in California housing. "Source of income" is defined in Government Code §12927(i) to include federal, state, and local housing subsidies and Section 8 vouchers.

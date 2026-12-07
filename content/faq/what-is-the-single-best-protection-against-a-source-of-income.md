@@ -18,7 +18,18 @@ sources:
   - label: 'CA Civil Rights Dept., Source of Income Protections in Housing (FAQ)'
     url: >-
       https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/02/SourceofIncomeFAQ_ENG.pdf
-annotations: []
+annotations:
+  - date: '2026-12-07'
+    type: additive
+    note: >-
+      December 2026: the criteria sheet is also the right place for the rules
+      owners usually improvise: occupancy (the common benchmark is two persons
+      per bedroom plus one), assistance animals (not pets, no pet deposit or pet
+      rent), and identity verification (an ITIN can stand in for a Social
+      Security number; immigration status is off limits). Takeaway: if a
+      question comes up on a call that the written criteria don't answer, add
+      the answer to the criteria before the next call.
+    post: the-test-is-whether-a-policy-exists
 ---
 
 Written screening criteria, published with every listing and applied the same way, in the same order, to every applicant. Most source-of-income complaints start with an improvised answer on the phone or a judgment call that wasn't written down.
