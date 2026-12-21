@@ -12,7 +12,19 @@ sources:
   - label: 'IRS, Like-Kind Exchanges — Real Estate Tax Tips'
     url: >-
       https://www.irs.gov/businesses/small-businesses-self-employed/like-kind-exchanges-real-estate-tax-tips
-annotations: []
+annotations:
+  - date: '2026-12-21'
+    type: additive
+    note: >-
+      December 2026: if the property is likely to pass to your children, weigh
+      that before you sell. Selling a long-held rental can trigger capital gains
+      tax and depreciation recapture now, while property held until death
+      generally passes to heirs at its fair market value on that date (IRS
+      Publication 551), which can erase the income-tax gain built up in your
+      lifetime. Takeaway: ask a CPA to compare selling, exchanging, and holding,
+      and have them account for any fire loss or insurance payout, before you
+      list.
+    post: before-you-sell-that-rental-read-this-first
 ---
 
 No. Selling outright is one choice, but it isn't the only one. Some owners rebuild and keep the property as a rental, and others trade into a different investment property through a Section 1031 tax-deferred exchange.
