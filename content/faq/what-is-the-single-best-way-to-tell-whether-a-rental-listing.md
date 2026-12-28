@@ -16,7 +16,15 @@ sources:
       https://dre.ca.gov/Licensees/Advisories/Advisory_2026_04_27_Scammers_Using_Names_Info_Impersonating_Agents.html
   - label: 'FTC, Rental Listing Scams'
     url: 'https://consumer.ftc.gov/articles/rental-listing-scams'
-annotations: []
+annotations:
+  - date: '2026-12-28'
+    type: additive
+    note: >-
+      This check has worked on one of our own listings. A prospect was already
+      deep in conversation with a fake landlord when she noticed the County
+      Property Management sign out front and called the number on it. That one
+      call ended the scam and saved her deposit.
+    post: is-this-rental-a-scam-three-checks-before-you-send-money
 ---
 
 Call a phone number you found yourself, never the one in the ad. Ask whether the person who contacted you works there and whether the home is really for rent at that price.

@@ -18,7 +18,17 @@ sources:
       27, 2026)
     url: >-
       https://dre.ca.gov/Licensees/Advisories/Advisory_2026_04_27_Scammers_Using_Names_Info_Impersonating_Agents.html
-annotations: []
+annotations:
+  - date: '2026-12-28'
+    type: additive
+    note: >-
+      If you filled out a rental application, treat your personal information as
+      stolen too, even if you never sent money. Freeze your credit with all
+      three bureaus: Equifax, Experian, and TransUnion. The Federal Trade
+      Commission confirms it is free, that you must contact each bureau, and
+      that it lasts until you lift it. Then warn the references you listed,
+      because the scammer has their contact information as well.
+    post: is-this-rental-a-scam-three-checks-before-you-send-money
 ---
 
 Contact the company that moved the money right away, tell them it was a scam, and ask them to reverse it. Speed matters more than anything else you do.

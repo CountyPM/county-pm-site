@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "verifiedOn": "2026-08-31",
+  "verifiedOn": "2026-06-25",
   "note": "Primary-source citations for recurring objective FAQ topics. The write pipeline attaches these automatically to matching objective entries; the agent does fresh web research for any objective claim not covered here. Track B (scripts/check-faq-sources.mjs) keeps these URLs alive. CURRENCY-CHECKED 2026-06-25 — see currencyNote fields. SLICE 3: each entry also carries `entities[]` — the authoritative orgs/statutes this topic is about, as schema.org-typed nodes with canonical `sameAs` URLs. lib/faq-entities.ts matches these to FAQ entries; structured-data.ts emits them as JSON-LD `about` so answer engines resolve each passage to its governing law/agency. | 2026-07-09: added AB 2801, §1950.5 deposits, AB 628 refrigerator, §1941.1 habitability, AB 325/RealPage pricing, SB 610 disaster, Costa-Hawkins, SOAR, agency/fiduciary, lease-survives-sale, IRS passive-loss/step-up, FHA down payment, insurance loss-of-use/Prop 103, owner-vs-investor rates. | 2026-09-07: added Ojai rent stabilization (Ord. 937) and Gov. Code §65400 ADU/JADU estimated-rent reporting. | 2026-09-21: added Gov. Code §66324 ADU/JADU impact-fee thresholds. | 2026-11-23: added SB 1296 / Civ. Code §1942.7.5 pet-policy disclosure (operative 2027-04-01). | 2026-12-21: added DRE private-listing guidance and rental-scam guidance (DRE/FTC).",
   "entities": [
     {
@@ -220,8 +220,8 @@
         "application screening",
         "credit check fee"
       ],
-      "facts": "California caps the tenant application screening fee at a statutory maximum that began at $30 (1998) and is adjusted annually by the Consumer Price Index, and the fee may not exceed the landlord's actual out-of-pocket screening costs plus reasonable time. The landlord must provide a receipt itemizing the out-of-pocket expenses.",
-      "currencyNote": "Verified current 2026-06-25 against Civ. Code 1950.6. The 'actual out-of-pocket cost only' rule is PROPOSED in SB 381 (2025-26), NOT yet law — do not state it as current. Re-check the CPI-adjusted dollar cap annually.",
+      "facts": "California caps the tenant application screening fee at a statutory maximum that began at $30 (1998) and is adjusted annually by the Consumer Price Index, and the fee may not exceed the landlord's actual out-of-pocket screening costs plus reasonable time. The landlord must provide a receipt itemizing the out-of-pocket expenses. Under 1950.6(c)(2) the landlord must either (A) consider completed applications in order received and approve the first who meets the written criteria (refund within 7 days if not considered; none if considered and denied on the criteria) or (B) refund the entire fee to unselected applicants within 7 days of selection or 30 days of application, whichever is first. 1950.6(e) requires return of any unused portion if references are not checked or no credit report is obtained.",
+      "currencyNote": "Verified current 2026-06-25 against Civ. Code 1950.6. The 'actual out-of-pocket cost only' rule is PROPOSED in SB 381 (2025-26), NOT yet law — do not state it as current. Re-check the CPI-adjusted dollar cap annually. Process rules in (c)(2) and (e) verified 2026-12-28 (text current as of Jan. 1, 2026); the section does not address applicant withdrawal.",
       "entities": [
         {
           "name": "Application screening fee, Cal. Civ. Code §1950.6",
@@ -958,6 +958,96 @@
         {
           "label": "FTC, What To Do if You Were Scammed",
           "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed"
+        }
+      ]
+    },
+    {
+      "id": "ca-recorder-notification-sb255",
+      "match": [
+        "sb 255",
+        "senate bill 255",
+        "27297.7",
+        "recorder notification",
+        "deed is recorded",
+        "title lock"
+      ],
+      "facts": "SB 255 (Ch. 351, Stats. 2025; Gov. Code 27297.7): each county shall establish a recorder notification program on or before Jan. 1, 2027; within 30 days of recording a deed, quitclaim deed, mortgage or deed of trust the recorder mails notice to the executing party at the pre-recording tax-bill address. No county liability for failure to notify; government-grantee documents and counties operating under 27297.6 are exempt. Ventura County has mailed notices on selected documents since 2013; Resolution 26-104 (Aug. 18, 2026) adopts the SB 255 program with a $5 fee per applicable document, paid at recording, effective Jan. 1, 2027. FTC: title lock insurance is not title insurance.",
+      "currencyNote": "Verified 2026-12-28 against the chaptered text and the county's own pages. The county's 'Fraud Notify' email alert could NOT be confirmed as still offered: it is absent from the county fraud page and a county site search returns no results. Do not state it as current without re-checking.",
+      "sources": [
+        {
+          "label": "SB 255 (Chapter 351, Statutes of 2025)",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB255"
+        },
+        {
+          "label": "Recorder notification program, Cal. Gov. Code §27297.7",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27297.7."
+        },
+        {
+          "label": "Ventura County Clerk-Recorder, Notice of Changes to Recording Fees, Requirements, and Services (effective January 1, 2027)",
+          "url": "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/10/2027-Recording-Notice.pdf"
+        },
+        {
+          "label": "Ventura County Clerk-Recorder, homeowner protection measures (March 25, 2026)",
+          "url": "https://clerkrecorder.venturacounty.gov/county-clerk/press-releases/ventura-county-clerk-and-recorders-office-highlights-its-homeowner-protection-measures-during-real-estate-fraud-prevention-month-march-2026/"
+        },
+        {
+          "label": "FTC, Home title lock insurance? Not a lock at all (August 2024)",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2024/08/home-title-lock-insurance-not-lock-all"
+        }
+      ]
+    },
+    {
+      "id": "ca-forged-deed",
+      "match": [
+        "forged deed",
+        "forging a deed",
+        "deed fraud",
+        "quiet title",
+        "fraudulent deed"
+      ],
+      "facts": "A deed with a forged grantor signature is void and passes no title even to a bona fide purchaser, unless the owner is estopped (requires negligence) (WFG v. Wells Fargo, 2020). A deed knowingly signed but induced by fraud is voidable (Schiavon, 2000). The recorder does not verify authenticity; clearing title takes a court action. Penal Code 115(e) lets a prosecutor move, after conviction, for an order adjudging the instrument void ab initio.",
+      "currencyNote": "Verified 2026-12-28 (Penal Code 115 text current as of Jan. 1, 2026). State the estoppel exception; do not write that a forged deed can never affect the owner.",
+      "sources": [
+        {
+          "label": "WFG National Title Ins. Co. v. Wells Fargo Bank, N.A. (Cal. Ct. App. 2020)",
+          "url": "https://law.justia.com/cases/california/court-of-appeal/2020/b294249.html"
+        },
+        {
+          "label": "Schiavon v. Arnaudo Brothers (2000) 84 Cal.App.4th 374",
+          "url": "https://law.justia.com/cases/california/court-of-appeal/4th/84/374.html"
+        },
+        {
+          "label": "Forged recorded instruments, Cal. Penal Code §115",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=115."
+        },
+        {
+          "label": "California DRE, Consumer Alert on forged and fraudulent deeds (2012)",
+          "url": "https://www.dre.ca.gov/files/pdf/ca/2012/consumeralert_forgedfraudulentdeeds.pdf"
+        }
+      ]
+    },
+    {
+      "id": "title-policy-post-policy-forgery",
+      "match": [
+        "title insurance",
+        "alta homeowner",
+        "post-policy forgery",
+        "owner's policy"
+      ],
+      "facts": "A standard owner's title policy covers pre-policy forgery; the ALTA Homeowner's Policy also covers certain post-policy forgery. ALTA 49 (new policy) and 49.1 (existing policy) endorsements add prospective forgery coverage, limited to improved 1-4 family residential property owned by natural persons or qualifying estate-planning entities.",
+      "currencyNote": "Verified 2026-12-28. California availability of ALTA 49/49.1 was NOT confirmed; say availability varies.",
+      "sources": [
+        {
+          "label": "California Department of Insurance, Title Insurance guide",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/Title-Insurance.cfm"
+        },
+        {
+          "label": "American Land Title Association, endorsements covering deed fraud and forgery (June 23, 2026)",
+          "url": "https://alta.org/news-and-publications/news/20260623-ALTA-Endorsements-Expand-Protection-Against-Deed-Fraud-and-Forgery"
+        },
+        {
+          "label": "Stewart Title of California, Owner's vs. Homeowner's policy comparison chart",
+          "url": "https://www.stewart.com/content/dam/stewart/Microsites/california/pdfs/ALTA%20Homeowners%20Comparison%20Chart_updated.pdf"
         }
       ]
     }
